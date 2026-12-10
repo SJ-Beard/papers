@@ -14,3 +14,6 @@ with MacTeX installed.
 The value-discovery paper also lives alongside its code and results in
 [`value-detect`](https://github.com/SJ-Beard/value-detect); this copy is part of the
 collected-papers record. Further papers to be added.
+
+Earlier work from 2011–2020 (papers, written evidence, articles and blog posts) is collected as
+clean PDFs in [`other-work/`](other-work/).
