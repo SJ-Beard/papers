@@ -68,6 +68,30 @@
 \authornote{Acknowledgement: We are most grateful to Aisha Dasgupta for the many discussions we have had on the population-poverty-environment nexus. This project was made possible through the support of grants from the Templeton World Charity Foundation and the Grantham Foundation. The opinions expressed in this publication are those of the authors and do not necessarily reflect the views of these foundations.}
 \abstract{In the Utilitarian tradition of Henry Sidgwick, population ethics is to be considered through the expectation of the sum of utilities of all who are ever born. However, this is unsuited for application to the real world because it takes as its subject the choice to be made by an idealized ``objective social planner'' and because it takes as its object a theoretical notion of well-being that is derived from no source and bounded by no constraint. In reality, ethical theories must extend into realms of actual decision-makers, who are subjective agents, and well-being, that is derived from consuming the resources of a finite planet. In this paper, we show how it is possible to amend the utilitarian model by altering the way well-beings are aggregated, to reflect the conditions that are faced by those whose decisions have the greatest impact on demographic change, and to combine it with a more realistic notion of well-being, which takes account of the biosphere's ability to supply humanity with goods and services. To demonstrate the flexibility of this model, we put it to work in investigating a critical question of population ethics that classical utilitarianism cannot contend with, how to explain and respond to differential fertility rates around the world. Our model can be used to study a range of phenomena that may lie behind these differences, including different approaches to property rights over natural resources, different ethical assumptions about the value of children, and the unequal distribution of resources. However, we conclude that there are reasons, not to let these differences stand but to use ethical insights, from our model and elsewhere, to advocate for changes that are likely to be in the long-term interest of humanity.}
 
+% SJ's choice (not APA): the abstract appears, without a heading, on the title page together
+% with the title, authors and author note (the title is moved up the page to make room).
+\makeatletter
+\renewcommand\maketitle{%
+  \check@author
+  \begin{center}
+    \vspace*{0pt}
+    \textbf{\@title}\par\vspace{0.5\baselineskip}
+    \displayauthors\\
+    \displayaffiliations\par
+  \end{center}
+  \vspace{0.5\baselineskip}
+  \@ifundefined{@abstract}{}{\noindent\@abstract\par}
+  \@ifundefined{@acks}{}{%
+    \vfill
+    \section*{\normalfont\normalsize\textbf\acksname}
+    \raggedright\setlength{\parindent}{0.5in}\indent\@acks\par}
+  \newpage
+  \fussy
+  \section*{\protect\normalfont\textbf{\@title}}
+  \raggedright\setlength{\parindent}{0.5in}%
+}
+\makeatother
+
 \begin{document}
 \maketitle
 % SJ's choice (not APA): single-spaced footnotes

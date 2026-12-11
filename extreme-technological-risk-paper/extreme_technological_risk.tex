@@ -15,6 +15,30 @@
 \abstract{Philosophers engaging with the most extreme forms of technological risk, and in particular with existential risk to humanity as a whole, tend to assume a consequentialist perspective on the grounds that it alone can take account of the harm such technology might cause to possible future people. We believe that this is a mistake, and that other ethical theories are no less able to account for the full badness of these risks. In this paper we consider extreme technological risk from a social contract perspective, and argue that we may have obligations to past, present, and future people, as well as to humanity as a whole, to prioritize the mitigation of extreme technological risk and advance the interests of future people.}
 \authornote{A version of this paper was published as Chapter 4, Evaluating Extreme Technological Risk: A Social Contract Based Approach, in Catherine Rhodes ed (2024) \textit{Managing Extreme Technological Risk}. World Scientific (pp. 109--126).}
 
+% SJ's choice (not APA): the abstract appears, without a heading, on the title page together
+% with the title, authors and author note (the title is moved up the page to make room).
+\makeatletter
+\renewcommand\maketitle{%
+  \check@author
+  \begin{center}
+    \vspace*{0pt}
+    \textbf{\@title}\par\vspace{0.5\baselineskip}
+    \displayauthors\\
+    \displayaffiliations\par
+  \end{center}
+  \vspace{0.5\baselineskip}
+  \@ifundefined{@abstract}{}{\noindent\@abstract\par}
+  \@ifundefined{@acks}{}{%
+    \vfill
+    \section*{\normalfont\normalsize\textbf\acksname}
+    \raggedright\setlength{\parindent}{0.5in}\indent\@acks\par}
+  \newpage
+  \fussy
+  \section*{\protect\normalfont\textbf{\@title}}
+  \raggedright\setlength{\parindent}{0.5in}%
+}
+\makeatother
+
 \begin{document}
 \maketitle
 % SJ's choice (not APA): single-spaced footnotes

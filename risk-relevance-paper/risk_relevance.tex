@@ -12,8 +12,32 @@
 \shorttitle{RISK, RELEVANCE, AND COMPETING CLAIMS}
 \authorsnames{SJ Beard}
 \authorsaffiliations{{Centre for the Study of Existential Risk, University of Cambridge}}
-\authornote{This paper was posted in 2026 but is based on material written in 2018 and 2019 and has not been updated since. Subsequent work that built on these ideas was published in other papers, including Beard, S., \& Kaczmarek, P. (2019). On the wrongness of human extinction. \textit{Argumenta}, \textit{5}, 85--97.. This work was facilitated by the Centre for Philosophy of Natural and Social Science at the London School of Economics, who hosted the author as a visitor in 2018.}
+\authornote{This paper was posted in 2026 but is based on material written in 2018 and 2019 and has not been updated since. Subsequent work that built on these ideas was published in other papers, including Beard, S., \& Kaczmarek, P. (2019). On the wrongness of human extinction. \textit{Argumenta}, \textit{5}, 85--97. This work was facilitated by the Centre for Philosophy of Natural and Social Science at the London School of Economics, who hosted the author as a visitor in 2018.}
 \abstract{This paper seeks to expand on Alex Voorhoeve's Aggregate Relevant Claims view to enable it to deal with cases involving known levels of risk to actually existing people. Voorhoeve's view involves two concepts, the strength of a claim and its relevance relative to other claims, which he argues are closely connected. In the first section of this paper, I examine how the concepts of strength and relevance might interact with risk and show that, if interpreted crudely, his view would face significant problems in such cases. I argue that we can make the Aggregate Relevant Claims view perform much better in relation to problems of risk by 1) separating the notions of relevance and strength and 2) redefining relevance not as a single number, analogous to strength, but as a range concept with upper and lower bounds of relevance that can move independently. Next, I argue that the same move can be used to improve upon the Aggregate Relevant Claims View's approach to assessing the relevance of claims whose strength arises from inequalities. Finally, I highlight some general conclusions about how my arguments can produce radically different approaches to aggregating competing claims under different conditions of risk and inequality, and why this seems to me intuitively attractive. In an appendix, I discuss whether the view can also be applied in terms of existential risk, in which the claims of possible future people are of particular concern.}
+
+% SJ's choice (not APA): the abstract appears, without a heading, on the title page together
+% with the title, authors and author note (the title is moved up the page to make room).
+\makeatletter
+\renewcommand\maketitle{%
+  \check@author
+  \begin{center}
+    \vspace*{0pt}
+    \textbf{\@title}\par\vspace{0.5\baselineskip}
+    \displayauthors\\
+    \displayaffiliations\par
+  \end{center}
+  \vspace{0.5\baselineskip}
+  \@ifundefined{@abstract}{}{\noindent\@abstract\par}
+  \@ifundefined{@acks}{}{%
+    \vfill
+    \section*{\normalfont\normalsize\textbf\acksname}
+    \raggedright\setlength{\parindent}{0.5in}\indent\@acks\par}
+  \newpage
+  \fussy
+  \section*{\protect\normalfont\textbf{\@title}}
+  \raggedright\setlength{\parindent}{0.5in}%
+}
+\makeatother
 
 \begin{document}
 \maketitle
